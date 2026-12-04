@@ -173,6 +173,7 @@ To fill this gap, we present [**_the first systematic survey of MCoT reasoning_*
 | [OpenVLThinker](https://github.com/yihedeng9/OpenVLThinker) | Qwen2.5-VL-7B-Instruct | T,I | SFT+RL | ✅ | GRPO | - |
 | [EchoInk-R1](https://arxiv.org/abs/2505.04623) | Qwen2.5-Omni-7B | T, I, A | RL | ❌ | GRPO | ✅ |
 | [Web-CogReasoner](https://arxiv.org/abs/2508.01858) | Qwen2.5-VL-7B | T, I | SFT | - | - | -
+| [ViRA](https://github.com/huawei-lin/ViRA) | Qwen (9B/27B) | T,I | RL | ❌ | CrossRPO | - |
 ---
 <!-- CVPR-8A2BE2 -->
 <!-- WACV-6a5acd -->
@@ -196,6 +197,7 @@ To fill this gap, we present [**_the first systematic survey of MCoT reasoning_*
 <details open>
 <summary><b>2026</b> &nbsp;·&nbsp; 16 papers</summary>
 
+- [**ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization**](https://arxiv.org/abs/2611.21605) [![Paper](https://img.shields.io/badge/Arxiv-2611.21605-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2611.21605) [![GitHub](https://img.shields.io/badge/Code-GitHub-181717.svg?logo=github)](https://github.com/huawei-lin/ViRA) [![Hugging Face](https://img.shields.io/badge/Model%20%26%20Bench-HuggingFace-yellow)](https://huggingface.co/collections/huaweilin/vira)
 - [**ImgCoT: Compressing Long Chain of Thought into Compact Visual Tokens for Efficient Multimodal Reasoning**](https://arxiv.org/abs/2601.22730) [![Paper](https://img.shields.io/badge/arXiv-b22222)](https://arxiv.org/abs/2601.22730) <!-- 01-26 -->
 - [**Do MLLMs Really See It: Reinforcing Visual Attention in Multimodal LLMs**](https://arxiv.org/abs/2602.08241) [![Paper](https://img.shields.io/badge/arXiv-b22222)](https://arxiv.org/abs/2602.08241) <!-- 02-26 -->
 - [**MIRROR: Multimodal Iterative Reasoning via Reflection on Visual Regions**](https://arxiv.org/abs/2602.18746) [![Paper](https://img.shields.io/badge/arXiv-b22222)](https://arxiv.org/abs/2602.18746) <!-- 02-26 -->
