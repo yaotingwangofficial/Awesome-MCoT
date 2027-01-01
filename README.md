@@ -458,6 +458,13 @@ To fill this gap, we present [**_the first systematic survey of MCoT reasoning_*
 
 ### MCoT Reasoning Over 3D
 <details open>
+<summary><b>2026</b> &nbsp;·&nbsp; 1 paper</summary>
+
+- [**Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines**](https://arxiv.org/abs/2611.11344) [![Paper](https://img.shields.io/badge/NeurIPS_2026-8A2BE2)](https://arxiv.org/abs/2611.11344) [![Star](https://img.shields.io/github/stars/tmlr-group/Spatial-Harness.svg?style=social&label=Star)](https://github.com/tmlr-group/Spatial-Harness) <!-- 11-08 -->
+
+</details>
+
+<details open>
 <summary><b>2025</b> &nbsp;·&nbsp; 3 papers</summary>
 
 - [**3D-R1: Enhancing Reasoning in 3D VLMs for Unified Scene Understanding**](https://arxiv.org/abs/2507.23478) [![Paper](https://img.shields.io/badge/arXiv-b22222)](https://arxiv.org/abs/2507.23478) <!-- 07-25 -->
