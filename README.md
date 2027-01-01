@@ -174,6 +174,8 @@ To fill this gap, we present [**_the first systematic survey of MCoT reasoning_*
 | [EchoInk-R1](https://arxiv.org/abs/2505.04623) | Qwen2.5-Omni-7B | T, I, A | RL | ❌ | GRPO | ✅ |
 | [Web-CogReasoner](https://arxiv.org/abs/2508.01858) | Qwen2.5-VL-7B | T, I | SFT | - | - | -
 | [ViRA](https://github.com/huawei-lin/ViRA) | Qwen (9B/27B) | T,I | RL | ❌ | CrossRPO | - |
+| [GTR](https://arxiv.org/abs/2503.08525) | LLaVA-7B | T, I | RL | ❌ | PPO + Guided Thought | - |
+| [GTR-Turbo](https://arxiv.org/abs/2512.13043) | Qwen2.5-VL | T, I | RL + Self-Distillation | ❌ | Multi-turn RL | - |
 ---
 <!-- CVPR-8A2BE2 -->
 <!-- WACV-6a5acd -->
@@ -755,6 +757,10 @@ The reasoning processes adopt either text-only or multimodal rationales.
 
 
 ## Agentic System
+
+- [**GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training**](https://arxiv.org/abs/2512.13043) [![Paper](https://img.shields.io/badge/CVPR-8A2BE2)](https://arxiv.org/abs/2512.13043) <!-- 12-25 -->
+
+- [**GTR: Guided Thought Reinforcement Prevents Thought Collapse in RL-based VLM Agent Training**](https://arxiv.org/abs/2503.08525) [![Paper](https://img.shields.io/badge/ICCV-00CED1)](https://arxiv.org/abs/2503.08525) <!-- 03-25 -->
 
 - [**SmartAgent: Chain-of-User-Thought for Embodied Personalized Agent in Cyber World**](https://arxiv.org/abs/2412.07472) ![Paper](https://img.shields.io/badge/arxiv-b22222) [![Star](https://img.shields.io/github/stars/tsinghua-fib-lab/SmartAgent.svg?style=social&label=Star)](https://github.com/tsinghua-fib-lab/SmartAgent) <!-- 02-25 -->
 
