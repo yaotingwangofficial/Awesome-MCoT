@@ -577,7 +577,9 @@ To fill this gap, we present [**_the first systematic survey of MCoT reasoning_*
 ### Cross-modal CoT Reasoning
 
 <details open>
-<summary><b>2026</b> &nbsp;·&nbsp; 1 papers</summary>
+<summary><b>2026</b> &nbsp;·&nbsp; 2 papers</summary>
+
+- [**From Surface to Depth: Towards Cognitive Appraisal Reasoning in Multimodal Emotion Understanding**](https://arxiv.org/abs/2610.11918) [![Paper](https://img.shields.io/badge/ICLR-355C7D)](https://arxiv.org/abs/2610.11918) [![Star](https://img.shields.io/github/stars/MSA-LMC/CogEmo.svg?style=social&label=Star)](https://github.com/MSA-LMC/CogEmo) <!-- 10-26 -->
 
 - [**UniVLR: Unifying Text and Vision in Visual Latent Reasoning for Multimodal LLMs**](https://arxiv.org/abs/2605.11856) [![Paper](https://img.shields.io/badge/arXiv-b22222)](https://arxiv.org/abs/2605.11856) <!-- 05-26 -->
 
