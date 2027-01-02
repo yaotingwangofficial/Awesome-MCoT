@@ -99,6 +99,7 @@ To fill this gap, we present [**_the first systematic survey of MCoT reasoning_*
 | [MM-Verify](https://github.com/Aurora-slz/MM-Verify)                 | 2025 | MathQA            | Math                 | T, I     | MC and Open    | 59,772    |
 | [VisualPRM400K](https://internvl.github.io/blog/2025-03-13-VisualPRM/)             | 2025 | ScienceQA         | Math, Science        | T, I     | MC and Open    | 400K      |
 | [R1-OneVision](https://github.com/Fancy-MLLM/R1-Onevision)              | 2025 | Diverse           | Diverse              | T, I     | MC and Open    | 155K      |
+| [CogEmo-40K](https://github.com/MSA-LMC/CogEmo) | 2027 | Emotion Reasoning | Affective Computing | T, V, A | MC and Open | 38,532 |
 
 
 
@@ -138,6 +139,7 @@ To fill this gap, we present [**_the first systematic survey of MCoT reasoning_*
 | [MME-CoT](https://mmecot.github.io/)                  | 2025 | VQA               | Science, Math, Common| T, I     | MC and Open    | 1,130     |
 | [EMMA](https://github.com/hychaochao/EMMA)                      | 2025 | VQA               | Science              | T, I     | MC and Open    | 2,788     |
 | [VisualProcessBench](https://huggingface.co/datasets/OpenGVLab/VisualProcessBench)        | 2025 | ScienceQA         | Math, Science        | T, I     | MC and Open    | 2,866     |
+| [CogEmo-Bench](https://github.com/MSA-LMC/CogEmo) | 2027 | Emotion Reasoning | Affective Computing | T, V, A | MC and Open | 1,008 |
 
 
 
